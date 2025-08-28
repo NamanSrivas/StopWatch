@@ -1,0 +1,7 @@
+.quote-container { width: 100%; max-width: 600px; margin-top: 12px; }
+.tech-quote-card { background: linear-gradient(135deg, rgba(0,0,0,.9), rgba(10,10,10,.85)); border: 2px solid rgba(138,43,226,.5); border-radius: 16px; padding: 18px; box-shadow: 0 12px 30px rgba(0,0,0,.8), 0 0 18px rgba(138,43,226,.25); text-align: center; }
+.card-header h3 { color: #8a2be2; font-family: Orbitron, monospace; margin: 0 0 8px; }
+.tech-quote { font-size: 1.15rem; color: #e0e0e0; font-style: italic; margin: 8px 0; }
+.quote-author { color: #00ffff; font-weight: 700; display: block; margin-top: 6px; }
+.btn-outline { border: 2px solid #8a2be2; color: #8a2be2; background: transparent; padding: 10px 16px; border-radius: 8px; cursor: pointer; }
+.loading-text { color: #8a2be2; }

@@ -1,0 +1,17 @@
+/* Tech UI Overlay Styles - DISABLED */
+
+.tech-ui-overlay {
+  display: none; /* Completely hide all HUD elements */
+}
+
+/* Hide all HUD elements */
+.hud-corner,
+.corner-lines,
+.system-info,
+.time-info,
+.status-info,
+.tech-info,
+.scan-line,
+.particles {
+  display: none !important;
+}
